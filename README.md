@@ -1,5 +1,8 @@
 \# pygamesense
 
+```bash
+pip install pygamesense
+
 A simple text-based game engine for event-driven gameplay.
 
 \## Features
