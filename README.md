@@ -1,4 +1,7 @@
-\# pygamesense
+```md
+# pygamesense
+
+## Installation
 
 ```bash
 pip install pygamesense
