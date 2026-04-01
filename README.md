@@ -1,33 +1,26 @@
-```md
-# pygamesense
+pygamesense
 
-## Installation
-
-```bash
-pip install pygamesense
 
 A simple text-based game engine for event-driven gameplay.
 
-\## Features
+Installation
+pip install pygamesense
 
-\- Player system (health, inventory, score)
 
-\- Event-based decision system
+Features
+Player system (health, inventory, score)
+Event-based decision system
+Game engine with actions and outcomes
+Win/Lose conditions
 
-\- Game engine with actions and outcomes
-
-\- Win/Lose conditions
-
-\## Example
-
-```python
-
+Example
 from pygamesense.player import Player
-
 from pygamesense.events import Event
-
 from pygamesense.engine import GameEngine
 
-\##Author
+player = Player("Hero")
+engine = GameEngine(player, [])
+print(player.name)
 
+Author
 Muhilvannan Elavazhagan
